@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Linear Team Dashboard",
   description: "Track team progress and metrics across Linear cycles",
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({
